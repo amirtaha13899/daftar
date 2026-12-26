@@ -112,10 +112,10 @@ jobs:
 
               sourceSets {
                   getByName("main") {
-                      manifest.srcFile("android/AndroidManifest.xml")
-                      java.srcDirs("android/src")
-                      res.srcDirs("android/res")
-                      assets.srcDirs("webapp")
+                      manifest.srcFile("../android/AndroidManifest.xml")
+                      java.srcDirs("../android/src")
+                      res.srcDirs("../android/res")
+                      assets.srcDirs("../webapp")
                   }
               }
           }
